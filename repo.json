@@ -1,0 +1,236 @@
+[
+  {
+    "category": "General",
+    "description": "Stream external media.\n",
+    "guid": "94EA4E14-8163-4989-96FE-0A2094BC2D6A",
+    "name": "Gelato",
+    "overview": "Stream external media.",
+    "owner": "lstb1t",
+    "versions": [
+      {
+        "changelog": "## [0.24.7.2] - 2025-12-06\n\n### 🐛 Bug Fixes\n\n- Always use primary id for first media source\n",
+        "checksum": "6218ad3e5b3a70b0aab25be2f38776e0",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.7.2/gelato_0.24.7.2.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-12-06T07:07:07Z",
+        "version": "0.24.7.2"
+      },
+      {
+        "changelog": "## [0.24.7.1] - 2025-12-04\n\n### 🚜 Refactor\n\n- Proxy search images instead of redirect\n",
+        "checksum": "55d9dd01925ed2249cb43c8dfaa02b2c",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.7.1/gelato_0.24.7.1.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-12-04T19:11:12Z",
+        "version": "0.24.7.1"
+      },
+      {
+        "changelog": "## [0.24.7.0] - 2025-12-04\n\n### 🚀 Features\n\n- Run stream purge weekly by eefault\n\n### 🚜 Refactor\n\n- Speedup purge\n",
+        "checksum": "257cd770f2d9baba88345cfc3c246677",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.7.0/gelato_0.24.7.0.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-12-04T18:02:55Z",
+        "version": "0.24.7.0"
+      },
+      {
+        "changelog": "## [0.24.6.7] - 2025-12-04\n\n### 🐛 Bug Fixes\n\n- Always use primary id for first media source\n",
+        "checksum": "2dca67a69654b76b31315073ea9ff86e",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.6.7/gelato_0.24.6.7.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-12-04T00:42:28Z",
+        "version": "0.24.6.7"
+      },
+      {
+        "changelog": "## [0.24.6.6] - 2025-12-03\n\n### 🐛 Bug Fixes\n\n- Always use primary id for first media source\n",
+        "checksum": "be8b168fe7f11a09ee96b8cd38a95ba0",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.6.6/gelato_0.24.6.6.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-12-03T21:30:53Z",
+        "version": "0.24.6.6"
+      },
+      {
+        "changelog": "## [0.24.6.5] - 2025-12-03\n\n### 🚜 Refactor\n\n- Handle addons that dont listen to skip\n",
+        "checksum": "6c35c3e5d3d79fbe70adfb520e279e95",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.6.5/gelato_0.24.6.5.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-12-03T16:43:03Z",
+        "version": "0.24.6.5"
+      },
+      {
+        "changelog": "## [0.24.6.4] - 2025-12-03\n\n### 🐛 Bug Fixes\n\n- Check ffor streams only whennitem is a video when inserting\n",
+        "checksum": "8f0e3218ddca92f253ad74a23b2a3817",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.6.4/gelato_0.24.6.4.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-12-03T07:34:46Z",
+        "version": "0.24.6.4"
+      },
+      {
+        "changelog": "## [0.24.6.3] - 2025-12-02\n\n### 🚜 Refactor\n\n- Catch collection save error a d retry a single time\n",
+        "checksum": "9a1d26a3f82ccd79cc86e1392ec5ef52",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.6.3/gelato_0.24.6.3.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-12-02T20:33:58Z",
+        "version": "0.24.6.3"
+      },
+      {
+        "changelog": "## [0.24.6.2] - 2025-12-02\n\n### 🐛 Bug Fixes\n\n- Dedupe item ids for collections\n",
+        "checksum": "734378b41c82edeea9c6d293810be469",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.6.2/gelato_0.24.6.2.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-12-02T20:16:26Z",
+        "version": "0.24.6.2"
+      },
+      {
+        "changelog": "## [0.24.6.1] - 2025-12-01\n\n### 🐛 Bug Fixes\n\n- Primary check on insert redirect\n",
+        "checksum": "92f9db29473584d611e4b1a02598d845",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.6.1/gelato_0.24.6.1.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-12-01T14:36:35Z",
+        "version": "0.24.6.1"
+      },
+      {
+        "changelog": "## [0.24.6.0] - 2025-12-01\n\n### 🚀 Features\n\n- Reprobe on uncached response\n",
+        "checksum": "6485e8fb27b5f568e128504b3b8faf64",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.6.0/gelato_0.24.6.0.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-12-01T13:21:04Z",
+        "version": "0.24.6.0"
+      },
+      {
+        "changelog": "## [0.24.5.6] - 2025-12-01\n\n### 🐛 Bug Fixes\n\n- Try to fix play next\n\n### 🚜 Refactor\n\n- Limit external subtitles to 2 per language\n",
+        "checksum": "69dffa5972981010456389b669a75ffa",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.5.6/gelato_0.24.5.6.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-12-01T10:22:40Z",
+        "version": "0.24.5.6"
+      },
+      {
+        "changelog": "## [0.24.5.5] - 2025-11-29\n\n### 🐛 Bug Fixes\n\n- Try to take userid from query if necessary\n",
+        "checksum": "6c7a937b6b934ecbbcd8f77a2b51e220",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.5.5/gelato_0.24.5.5.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-11-29T11:06:06Z",
+        "version": "0.24.5.5"
+      },
+      {
+        "changelog": "## [0.24.5.4] - 2025-11-28\n\n### 🐛 Bug Fixes\n\n- Take into account local files on stream sync\n",
+        "checksum": "bfc4a5a1901d176d015c099dd3a7f9f2",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.5.4/gelato_0.24.5.4.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-11-28T09:34:46Z",
+        "version": "0.24.5.4"
+      },
+      {
+        "changelog": "## [0.24.5.3] - 2025-11-28\n\n### ⚡ Performance\n\n- Make purge delete in parallel\n",
+        "checksum": "e0f132d8f9ae718917e90c877bce889f",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.5.3/gelato_0.24.5.3.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-11-28T08:22:08Z",
+        "version": "0.24.5.3"
+      },
+      {
+        "changelog": "## [0.24.5.2] - 2025-11-27\n\n### 🐛 Bug Fixes\n\n- Downloads when no mediasource is given\n",
+        "checksum": "d0590854df1a05e582eae7c5446ade6f",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.5.2/gelato_0.24.5.2.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-11-27T15:16:46Z",
+        "version": "0.24.5.2"
+      },
+      {
+        "changelog": "## [0.24.5.1] - 2025-11-27\n\n### 🐛 Bug Fixes\n\n- Prefix collection id with type as the tmdb addon does not seem to use unique ids\n",
+        "checksum": "58581239680a9c9afe18f200028aac54",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.5.1/gelato_0.24.5.1.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-11-27T09:17:44Z",
+        "version": "0.24.5.1"
+      },
+      {
+        "changelog": "## [0.24.5.0] - 2025-11-27\n\n### 🚀 Features\n\n- Use overview for episodes\n",
+        "checksum": "a54e84294523a9e54f5b6de9981b14e4",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.5.0/gelato_0.24.5.0.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-11-27T08:20:34Z",
+        "version": "0.24.5.0"
+      },
+      {
+        "changelog": "## [0.24.4.1] - 2025-11-27\n\n### 🐛 Bug Fixes\n\n- Make addtocollectionids thread safe\n",
+        "checksum": "2fd3a8150c12284f00e3d37d0e7b3626",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.4.1/gelato_0.24.4.1.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-11-27T08:09:10Z",
+        "version": "0.24.4.1"
+      },
+      {
+        "changelog": "## [0.24.4.0] - 2025-11-27\n\n### 🚀 Features\n\n- Add parralism to catalog import and process metadata in background\n",
+        "checksum": "8a0baef2cee53ec3e162792edeaf4ccd",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.4.0/gelato_0.24.4.0.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-11-27T07:58:43Z",
+        "version": "0.24.4.0"
+      },
+      {
+        "changelog": "## [unreleased]\n\n### 🐛 Bug Fixes\n\n- Collection purge\n",
+        "checksum": "9b52e0f65ecb51ca3e8811a54f605e35",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.3.4/gelato_0.24.3.4.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-11-26T11:13:13Z",
+        "version": "0.24.3.4"
+      },
+      {
+        "changelog": "## [unreleased]\n\n### 🐛 Bug Fixes\n\n- Show play button when only a single stream\n",
+        "checksum": "40101125bb1fc8bcc565bde47174f297",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.3.3/gelato_0.24.3.3.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-11-25T18:00:13Z",
+        "version": "0.24.3.3"
+      },
+      {
+        "changelog": null,
+        "checksum": "37e93892f10538231d81c72cf963d2a8",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.3.2/gelato_0.24.3.2.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-11-24T21:23:57Z",
+        "version": "0.24.3.2"
+      },
+      {
+        "changelog": null,
+        "checksum": "e2d1c3b94ba492fe56b7b05990e1188e",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.3.1/gelato_0.24.3.1.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-11-24T16:53:08Z",
+        "version": "0.24.3.1"
+      },
+      {
+        "changelog": "<!-- Release notes generated using configuration in .github/release.yml at main -->\n\n\n\n**Full Changelog**: https://github.com/lostb1t/Gelato/compare/v0.24.2.0...v0.24.3.0",
+        "checksum": "fd2be495ff890c9e0cc92c8e1c4a487d",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.3.0/gelato_0.24.3.0.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-11-24T09:01:43Z",
+        "version": "0.24.3.0"
+      },
+      {
+        "changelog": "<!-- Release notes generated using configuration in .github/release.yml at main -->\n\n\n\n**Full Changelog**: https://github.com/lostb1t/Gelato/compare/v0.24.1.0...v0.24.2.0",
+        "checksum": "335e3e0919ae297031948282b150bf5f",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.2.0/gelato_0.24.2.0.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-11-23T18:45:25Z",
+        "version": "0.24.2.0"
+      },
+      {
+        "changelog": "<!-- Release notes generated using configuration in .github/release.yml at main -->\n\n\n\n**Full Changelog**: https://github.com/lostb1t/Gelato/compare/v0.24.0.0...v0.24.1.0",
+        "checksum": "3769caf9d577d7825b2e910d345fcb1b",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.1.0/gelato_0.24.1.0.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-11-23T18:22:46Z",
+        "version": "0.24.1.0"
+      },
+      {
+        "changelog": "<!-- Release notes generated using configuration in .github/release.yml at main -->\n\n\n\n**Full Changelog**: https://github.com/lostb1t/Gelato/compare/v0.23.1.0...v0.24.0.0",
+        "checksum": "ad6e52c04d57c48af4719e4c444aa069",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.24.0.0/gelato_0.24.0.0.zip",
+        "targetAbi": "10.7.0.0",
+        "timestamp": "2025-11-23T11:03:54Z",
+        "version": "0.24.0.0"
+      }
+    ]
+  }
+]
